@@ -1,0 +1,274 @@
+{
+  "heading": "G6_LCM by listing multiples and prime factorisation",
+  "topics": [
+    {
+      "heading": "LCM by listing multiples and prime factorisation",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": [
+      "Who is correct about the LCM of 3 and 4? <div style='display:flex;text-align:center'><div style='width:50%'>Zara says:<br>Multiples of 3 are 3, 6, 9, 12, 15<br>Multiples of 4 are 4, 8, 12, 16 </div><div style='width:50%'>Leo says:<br>Multiples of 3 are 3, 6, 9, 12<br>Multiples of 4 are 4, 8, 12 </div></div>Who is correct?"
+    ],
+    "options": [
+      { "text": "Zara" },
+      { "text": "Leo" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "image": "",
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Who is correct about the LCM of 5 and 9? <div style='display:flex;text-align:center'><div style='width:50%'>Liam says:<br>Multiples of 5 are 5, 10, 15, 20, 25, 30, 35, 40, 45, 50<br>Multiples of 9 are 9, 18, 27, 36, 45, 54, 63, 72, 81, 90 <br>So the LCM is 45. </div><div style='width:50%'>Ella says: <br>Multiples of 5 are 5, 10, 15, 20, 25. <br>Multiples of 9 are 9, 18, 27. <br>So the LCM is 27.</div></div>Who is correct?"
+    ],
+    "options": [
+      { "text": "Liam" },
+      { "text": "Ella" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "image": "",
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Who is correct about the LCM of 4 and 10? <div style='display:flex;text-align:center'><div style='width:50%'>Isla says: <br>Multiples of 4 are: 4, 8, 12, 16, 20, 24 <br>Multiples of 10 are: 10, 20, 30 <br>So the LCM is 20. </div> <div style='width:50%'>Jack says: <br>Multiples of 4 are: 4, 8, 12 <br>Multiples of 10 are: 10, 20 <br>So the LCM is 12.</div></div>Who is correct?"
+    ],
+    "options": [
+      { "text": "Isla" },
+      { "text": "Jack" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "image": "",
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Fill in the blanks to find the LCM of 4 and 9.<br>Multiples of 4 are: 4, 8, 12, ______, 20, 24, ______, 36<br>Multiples of 9 are: 9, 18, ______, 36, ______<br>Therefore, the LCM of 4 and 9 is: ______"
+    ],
+    "input": ["","","","" ,"" ],
+    "answer": ["16","28","27","45","36"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Fill in the blanks to find the LCM of 6 and 10.<br>Multiples of 6 are: 6, ______, 18, ______, 30<br>Multiples of 10 are: ______, 20, ______, ______<br>Therefore, the LCM of 6 and 10 is: ______"
+    ],
+    "input": ["","","","" ,"" ,""],
+    "answer": ["12","24","10","30","40","30"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Who is correct about the LCM of 2, 6, and 8 using prime factorisation? <div style='display:flex;text-align:center'><div style='width:50%'>Jacob says: <br>2 = 2 <br>6 = 2 × 3 <br>8 = 2³ <br>So LCM = 2³ × 3 = 24 </div><div style='width:50%'>Isla says: <br>2 = 2 <br>6 = 2 × 3 <br>8 = 2³ <br>So LCM = 2 × 3 = 6 </div></div>Who is correct?"
+    ],
+    "options": [
+      { "text": "Jacob" },
+      { "text": "Isla" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "image": "",
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Arjun wants to find the smallest number divisible by both 4 and 9. What number should he choose?"
+    ],
+    "options": [
+      { "text": "12" },
+      { "text": "18" },
+      { "text": "36" },
+      { "text": "45" }
+    ],
+    "image": "",
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "What is the LCM of 12 and 16?"
+    ],
+    "options": [
+      { "text": "32" },
+      { "text": "36" },
+      { "text": "42" },
+      { "text": "48" }
+    ],
+    "image": "",
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "What is the LCM of 5, 6, and 8?"
+    ],
+    "options": [
+      { "text": "40" },
+      { "text": "60" },
+      { "text": "80" },
+      { "text": "120" }
+    ],
+    "image": "",
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "What is the LCM of 3, 5, and 9?"
+    ],
+    "options": [
+      { "text": "45" },
+      { "text": "90" },
+      { "text": "15" },
+      { "text": "60" }
+    ],
+    "image": "",
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "The smallest number that is divisible by both 4 and 6 is 12."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "image": "",
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "The smallest number divisible by both 5 and 12 is 60."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "image": "",
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "The smallest number divisible by both 7 and 14 is 7."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "image": "",
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The smallest number divisible by both 9 and 6 is 18."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "image": "",
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "The smallest number divisible by both 8 and 10 is 40."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "image": "",
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Meera is trying to find the smallest number divisible by 3, 4, and 5. What is the correct answer?"
+    ],
+    "options": [
+      { "text": "20" },
+      { "text": "30" },
+      { "text": "60" },
+      { "text": "120" }
+    ],
+    "image": "",
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Ethan wants to find the smallest number divisible by 6 and 15. What should he choose?"
+    ],
+    "options": [
+      { "text": "15" },
+      { "text": "30" },
+      { "text": "45" },
+      { "text": "90" }
+    ],
+    "image": "",
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Zara is finding the smallest number divisible by 12 and 18. What is the answer?"
+    ],
+    "options": [
+      { "text": "36" },
+      { "text": "72" },
+      { "text": "18" },
+      { "text": "24" }
+    ],
+    "image": "",
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Aditya wants the smallest number divisible by 4, 6, and 8. What number should he select?"
+    ],
+    "options": [
+      { "text": "24" },
+      { "text": "48" },
+      { "text": "12" },
+      { "text": "96" }
+    ],
+    "image": "",
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Sophia is trying to find the smallest number divisible by 9 and 12. What should she choose?"
+    ],
+    "options": [
+      { "text": "18" },
+      { "text": "36" },
+      { "text": "72" },
+      { "text": "108" }
+    ],
+    "image": "",
+    "answer": 1
+  }
+
+]
+
+
+
+
+    }
+  ]
+}
